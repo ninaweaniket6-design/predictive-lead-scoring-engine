@@ -1,0 +1,16 @@
+Feature,Importance_Mean,Importance_Std
+Time_Spent_Seconds,0.12078,0.00692
+Last_Activity,0.06166,0.00435
+Days_Since_Last_Touch,0.03655,0.0037
+Pricing_Page_Views,0.0317,0.00374
+Lead_Origin,0.02756,0.00343
+Email_Open_Rate,0.01546,0.00305
+Content_Downloads,0.01499,0.00151
+Pages_Per_Visit,0.01318,0.00128
+Lead_Source,0.00945,0.00152
+Do_Not_Email,0.00861,0.00181
+Total_Visits,0.0083,0.00199
+Company_Size,0.00116,0.00083
+Region,0.00053,0.0003
+Industry,-2e-05,0.00015
+Estimated_Deal_Value_USD,-0.00021,0.00026

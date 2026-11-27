@@ -1,0 +1,45 @@
+{
+  "best_model": "Logistic Regression",
+  "dataset_rows": 10000,
+  "overall_conversion_rate": 0.362,
+  "best_metrics": {
+    "Model": "Logistic Regression",
+    "CV_ROC_AUC_Mean": 0.8306,
+    "CV_ROC_AUC_Std": 0.0049,
+    "Test_ROC_AUC": 0.8416,
+    "Test_PR_AUC": 0.7783,
+    "Accuracy": 0.78,
+    "Precision": 0.7367,
+    "Recall": 0.6105,
+    "F1_Score": 0.6677
+  },
+  "top_20_pct_conversion_capture": 45.99,
+  "top_30_pct_conversion_capture": 61.05,
+  "lift_at_top_20_pct": 2.3,
+  "confusion_matrix": {
+    "tn": 1118,
+    "fp": 158,
+    "fn": 282,
+    "tp": 442
+  },
+  "tier_breakdown": {
+    "Cold": {
+      "lead_count": 6094,
+      "actual_conversion_rate": 0.1703,
+      "avg_score": 17.0098,
+      "expected_pipeline_usd": 14682531.6
+    },
+    "Warm": {
+      "lead_count": 2314,
+      "actual_conversion_rate": 0.5359,
+      "avg_score": 54.0072,
+      "expected_pipeline_usd": 19907470.34
+    },
+    "Hot": {
+      "lead_count": 1592,
+      "actual_conversion_rate": 0.843,
+      "avg_score": 83.743,
+      "expected_pipeline_usd": 20684838.99
+    }
+  }
+}

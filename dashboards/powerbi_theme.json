@@ -1,0 +1,43 @@
+{
+  "name": "LeadScoringExecutive",
+  "dataColors": [
+    "#1D4ED8",
+    "#16A34A",
+    "#F59E0B",
+    "#64748B",
+    "#0D9488",
+    "#DC2626",
+    "#4F46E5",
+    "#0284C7"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1D4ED8",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E2E8F0"
+              }
+            },
+            "radius": 8
+          }
+        ]
+      }
+    }
+  }
+}

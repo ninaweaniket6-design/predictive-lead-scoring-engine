@@ -1,0 +1,46 @@
+// =========================================================================
+// Power BI DAX Measures — Predictive Lead Scoring Engine
+// Import `data/processed/scored_leads.csv` as table `scored_leads`
+// =========================================================================
+
+Total Leads =
+COUNTROWS(scored_leads)
+
+Hot Leads =
+CALCULATE(
+    COUNTROWS(scored_leads),
+    scored_leads[Lead_Tier] = "Hot"
+)
+
+Hot Lead Share % =
+DIVIDE([Hot Leads], [Total Leads], 0)
+
+Average Lead Score =
+AVERAGE(scored_leads[Lead_Score])
+
+Actual Conversion Rate % =
+AVERAGE(scored_leads[Converted])
+
+Predicted Conversion Rate % =
+AVERAGE(scored_leads[Conversion_Probability])
+
+Hot Tier Conversion Rate % =
+CALCULATE(
+    AVERAGE(scored_leads[Converted]),
+    scored_leads[Lead_Tier] = "Hot"
+)
+
+Total Potential Pipeline ($) =
+SUM(scored_leads[Estimated_Deal_Value_USD])
+
+Expected Weighted Pipeline ($) =
+SUM(scored_leads[Expected_Pipeline_Value_USD])
+
+Hot Tier Expected Pipeline ($) =
+CALCULATE(
+    SUM(scored_leads[Expected_Pipeline_Value_USD]),
+    scored_leads[Lead_Tier] = "Hot"
+)
+
+Conversion Lift (Hot vs Overall) =
+DIVIDE([Hot Tier Conversion Rate %], [Actual Conversion Rate %], 0)
